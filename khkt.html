@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>AI LÀ CÔNG CỤ HỖ TRỢ, KHÔNG PHẢI BỘ NÃO THAY THẾ</title>
+
+<style>
+  body {
+    background: linear-gradient(to bottom right, #0f2027, #2c5364);
+    font-family: "Segoe UI", "Tahoma", "Verdana", sans-serif;
+    color: #fff;
+    margin: 40px;
+    line-height: 1.7;
+  }
+
+  h1 {
+  text-align: center;
+  font-weight: bold;
+  font-style: italic;
+  margin-bottom: 30px;
+  background: linear-gradient(
+    90deg,
+    #00fff7,
+    #ffea00,
+    #ff00ff,
+    #00ff88
+  );
+  background-size: 300% 300%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: gradientMove 4s ease infinite;
+  text-shadow: 2px 2px 15px rgba(0,255,255,0.4);
+}
+  @keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+  h2:nth-of-type(1) { color: #0ff; }
+  h2:nth-of-type(2) { color: #ff0; }
+  h2:nth-of-type(3) { color: #f0f; }
+  h2:nth-of-type(4) { color: #0f0; }
+
+  h2 {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-shadow: 1px 1px 5px rgba(0,0,0,0.4);
+  }
+
+  .content-box {
+    position: relative;
+    border-radius: 16px;
+    padding: 25px 30px;
+    margin-bottom: 30px;
+    background: rgba(255,255,255,0.05);
+    overflow: hidden;
+    color: #fff;
+    box-shadow: 0 0 20px rgba(0,255,255,0.2), 0 0 40px rgba(255,255,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    .content-box {
+  opacity: 0.92;
+}
+.content-box:hover {
+  opacity: 1;
+}
+
+  }
+
+  p {
+    font-size: 17px;
+    margin-bottom: 15px;
+  }
+
+  .center-img {
+    text-align: center;
+    margin: 20px 0;
+  }
+
+  .center-img img {
+    width: 450px;
+    max-width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(255,255,255,0.3);
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+  }
+
+  @keyframes neonPulse {
+    0% { box-shadow: 0 0 15px #0ff, 0 0 30px #0ff; }
+    50% { box-shadow: 0 0 30px #ff0, 0 0 60px #ff0; }
+    100% { box-shadow: 0 0 15px #0ff, 0 0 30px #0ff; }
+  }
+
+  @keyframes lightSweep {
+    0% { transform: translateX(-100%) skewX(-20deg); opacity: 0; }
+    50% { opacity: 0.5; }
+    100% { transform: translateX(200%) skewX(-20deg); opacity: 0; }
+  }
+
+  .content-box:hover {
+    animation: neonPulse 1.2s infinite alternate;
+    transform: translateY(-8px) scale(1.05);
+    cursor: pointer;
+  }
+
+  .content-box::before {
+    content: "";
+    position: absolute;
+    top: 0; left: -100%;
+    width: 50%;
+    height: 100%;
+    background: linear-gradient(
+      120deg,
+      rgba(255,255,255,0.1) 0%,
+      rgba(255,255,255,0.3) 50%,
+      rgba(255,255,255,0) 100%
+    );
+    transform: skewX(-20deg);
+  }
+
+  .content-box:hover::before {
+    animation: lightSweep 1s forwards;
+  }
+
+  .content-box:hover img {
+    transform: scale(1.08) rotate(-2deg);
+    box-shadow: 0 0 30px rgba(255,255,255,0.6);
+  }
+
+  .center-media {
+    text-align: center;
+    margin: 30px 0;
+  }
+
+  .center-media video,
+  .center-media audio {
+    display: block;
+    margin: 20px auto;
+  }
+</style>
+</head>
+
+<body>
+
+<h1><i>AI LÀ CÔNG CỤ HỖ TRỢ, KHÔNG PHẢI BỘ NÃO THAY THẾ</i></h1>
+
+<h2>1. Khi đáp án đến quá nhanh</h2>
+<div class="content-box">
+  <p>
+   AI giúp việc học trở nên nhanh và thuận tiện hơn bao giờ hết. Chỉ trong vài
+ giây, một câu trả lời có thể xuất hiện đầy đủ và rõ ràng. Tuy nhiên, khi việc tìm 
+ kiếm đáp án trở nên quá dễ dàng, nhiều học sinh dần bỏ qua quá trình suy nghĩ, phân 
+ tích và thử đúng sai - những yếu tố quan trọng để hình thành tư duy thật sự.
+  </p>
+  <div class="center-img">
+    <img src="https://images2.thanhnien.vn/528068263637045248/2025/7/31/a-4-17539671355971739673169.jpg" />
+  </div>
+</div>
+
+<h2>2. AI không sai, cách dùng mới quan trọng</h2>
+<div class="content-box">
+  <p>
+    AI không làm học sinh kém thông minh hơn, và cũng không phải nguyên nhân trực 
+    tiếp khiến tư duy bị mai một. Vấn đề chỉ xuất hiện khi AI được sử dụng như một "bộ não 
+    thay thế" thay vì một công cụ hỗ trợ. Khi đó, con người tiếp nhận kết quả mà không còn 
+    chủ động suy nghĩ hay phản biện.
+  </p>
+  <div class="center-img">
+    <img src="https://images2.thanhnien.vn/528068263637045248/2024/8/21/3-1724253757671254001342.jpg" />
+  </div>
+</div>
+
+<h2>3. Điều gì xảy ra khi ta ngừng suy nghĩ</h2>
+<div class="content-box">
+  <p>
+ Khi con người không còn dành thời gian để tự suy nghĩ và tìm lời giải, tư duy độc lập sẽ dần bị thu 
+ hẹp. Khả năng phân tích, phản biện và sáng tạo không mất đi ngay lập tức, nhưng sẽ yếu dần theo thời
+ gian vì không được rèn luyện thường xuyên. Việc học có thể trở nên nhanh hơn nhờ AI, nhưng sự hiểu 
+ biết lúc này chỉ dừng lại ở bề mặt, thiếu chiều sâu và sự chắc chắn. Đó là một sự thay đổi âm thầm,
+ khó nhận ra, nhưng ảnh hưởng lâu dài đến năng lực tư duy của mỗi người.
+  </p>
+  <div class="center-img">
+    <img src="https://base.vn/wp-content/uploads/2025/04/AI-trong-giao-duc.webp" />
+  </div>
+</div>
+<h2>4. Giữ quyền chủ động trong thời đại AI </h2>
+<div class="content-box">
+  <p>
+  AI sẽ phát huy giá trị tích cực nhất khi được dùng để gợi ý, mở rộng góc nhìn và hỗ trợ quá trình học 
+  tập. Khi con người vẫn giữ vai trò chủ động trong việc suy nghĩ và đặt câu hỏi, AI không làm tư duy 
+  yếu đi, mà ngược lại, còn giúp tư duy phát triển mạnh mẽ hơn.
+  </p>
+  <div class="center-img">
+    <img src="https://img.baobacninhtv.vn/Medias/568/2024/11/25/16%20cabp.jpg" />
+  </div>
+</div>
+<div class="center-media">
+  <video controls width="600">
+    <source src="video kĩ sư điện tử.mp4" type="video/mp4">
+  </video>
+
+  <audio controls>
+    <source src="dongluc.mp3.mp3" type="audio/mp3">
+  </audio>
+</div>
+
+</body>
+</html>
